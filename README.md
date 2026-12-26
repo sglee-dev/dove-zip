@@ -2,7 +2,7 @@
 
 광고 · 팝업 없는 압축 / 해제 프로그램 (Windows 10 / 11, 64비트).
 
-이 저장소에는 설치 파일과 사용 설명서만 있습니다. [**Releases**](https://github.com/sglee-dev/dove-zip-release/releases/latest)에서 받으세요.
+이 저장소에는 설치 파일과 사용 설명서만 있습니다. [**Releases**](https://github.com/sglee-dev/dove-zip/releases/latest)에서 받으세요.
 
 | 파일 | 내용 |
 |---|---|
